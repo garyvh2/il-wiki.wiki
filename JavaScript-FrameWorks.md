@@ -1,4 +1,4 @@
-* [Polymer]()
+* [Polymer](https://github.com/garyvh2/il-wiki/wiki/Polymer)
 * [AngularJS]()
 * [AngularIO]()
 * [React]()
