@@ -1,5 +1,5 @@
 * [Shadow DOM & styling]()
-* [Custom elements]()
+* [Custom elements](https://github.com/garyvh2/il-wiki/wiki/Custom-elements/)
 * [Data system]()
 * [Events]()
 * [Tools]()
