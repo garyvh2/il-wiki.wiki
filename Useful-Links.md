@@ -6,3 +6,6 @@
 
 # The JavaScript Objects
 - [Inheritance and Prototype by MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain)
+
+# The JavaScript Performance
+- [The Cost Of JS](https://medium.com/@addyosmani/the-cost-of-javascript-in-2018-7d8950fbb5d4)
