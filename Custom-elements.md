@@ -1,4 +1,6 @@
-This elements provide a component model to the web.
+One of the key features of the Web Components standard is the ability to create custom elements that encapsulate your functionality on an HTML page, rather than having to make do with a long, nested batch of elements that together provide a custom page feature. [[1]](https://is.gd/NidV0K)
+
+
 
 **Custom elements:**
 * It allows associating code classes with a custom element name (HTML-directive)
