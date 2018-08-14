@@ -64,6 +64,7 @@ Polymer takes advantage of this API to allow us to define **Autonomous custom el
 
 ---
 <a name="CustomEl"></a> [1]: _Extracted from `Using custom elements` article by MDN_ (https://is.gd/NidV0K)
+
 <a name="HTMLInterface"></a> [2]: _Is important to review `HTMLElement` article by MDN (https://is.gd/4IPnjo) and related articles within `Related pages for HTML DOM` section_
 
 _Relevant Links_
