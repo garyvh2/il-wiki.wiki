@@ -22,11 +22,11 @@ customElements.define('word-count', WordCount, { extends: 'p' });
 
 On HTML, each DOM Element has an `Interface` that extends the default [HTMLElement]() with additional methods in reference to the specific method, this interfaces are implemented by each browser engine (`V8`, `Gecko`, `WebKit`, etc) following the W3 recommendations and standards. To fulfill this purpose, Polymer presents the class `PolymerElement` which provides the API for Polymer's key meta-programming features including template stamping, data-binding, attribute deserialization, and property change observation.
 
-![](https://github.com/garyvh2/il-wiki/blob/master/img/element.PNG?raw=true)
+<img src="https://github.com/garyvh2/il-wiki/blob/master/img/element.PNG?raw=true" width="60%">
 
 _This is an example of the inheritance diagram for the DOM Input Element_
 
-![](https://github.com/garyvh2/il-wiki/blob/master/img/polymerelement.png?raw=true)
+<img src="https://github.com/garyvh2/il-wiki/blob/master/img/polymer-element.png?raw=true?raw=true" width="60%">
 
 _This is the inheritance diagram for Polymer's PolymerElement Class_
 
@@ -34,8 +34,17 @@ _This is the inheritance diagram for Polymer's PolymerElement Class_
 
 There are two types of custom elements:
 
-* **Autonomous custom elements** are standalone, they don't inherit from standard HTML elements. You use these on a page by literally writing them out as an HTML element. For example <popup-info>, or document.createElement("popup-info").
-* **Customized built-in elements** inherit from basic HTML elements. To create one of these, you have to specify which element they extend (as implied in the examples above), and they are used by writing out the basic element but specifying the name of the custom element in the is attribute (or property). For example <p is="word-count">, or document.createElement("p", { is: "word-count" }).
+* **Autonomous custom elements** are standalone, they don't inherit from standard HTML elements. You use these on a page by literally writing them out as an HTML element. For example
+
+```
+<popup-info>, or document.createElement("popup-info").
+```
+
+* **Customized built-in elements** inherit from basic HTML elements. To create one of these, you have to specify which element they extend (as implied in the examples above), and they are used by writing out the basic element but specifying the name of the custom element in the is attribute (or property). For example
+
+```
+<p is="word-count">, or document.createElement("p", { is: "word-count" }).
+```
 
 Polymer takes advantage of this API to allow us to define **Autonomous custom elements** based on `PolymerElement`. 
 
