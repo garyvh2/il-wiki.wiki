@@ -20,7 +20,7 @@ class WordCount extends HTMLParagraphElement {
 customElements.define('word-count', WordCount, { extends: 'p' });
 ```
 
-On HTML, each DOM Element has an `Interface` that extends the default [HTMLElement]() with additional methods in reference to the specific method, this interfaces are implemented by each browser engine (`V8`, `Gecko`, `WebKit`, etc) following the W3 recommendations and standards. To fulfill this purpose, Polymer presents the class `PolymerElement` which provides the API for Polymer's key meta-programming features including template stamping, data-binding, attribute deserialization, and property change observation.
+On HTML, each DOM Element has an `Interface` that extends the default [HTMLElement]() with additional methods in reference to the specific functionality of the DOM element, this interfaces are implemented by each browser engine (`V8`, `Gecko`, `WebKit`, etc) following the W3 recommendations and standards. To fulfill this purpose, Polymer presents the class `PolymerElement` which provides the API for Polymer's key meta-programming features including template stamping, data-binding, attribute deserialization, and property change observation.
 
 <img src="https://github.com/garyvh2/il-wiki/blob/master/img/element.PNG?raw=true" width="60%">
 
