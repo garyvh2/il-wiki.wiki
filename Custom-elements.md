@@ -57,7 +57,7 @@ The `HTMLElement` have a list of default life cycle callbacks which are called u
 
 | Callback | Description |
 | :------: | :---------- |
-| constructor | This is the space where you can set default variables or event listeners, this is called when the element is created or a previously created one gets defined. If you weren't working with Polymer this is the place were you should work on the CustomElement template, setting up it's Shadow Root and Host and attaching the respective DOM and styles to it.<br>The constructor can't examine the element's attributes or children, and the constructor can't add attributes or children. |
+| constructor | This is the space where you can set `default variables` or `event listeners`, this is called when the `element is created` or a previously created one `gets defined` (defined on DOM but the JS containing the component haven't been read yet).<br>The constructor can't examine the element's attributes or children, and the constructor can't add attributes or children.<br>If you weren't working with Polymer this is the place were you should work on the CustomElement template, setting up it's Shadow Root and Host and attaching the respective DOM and styles to it. |
 | connectedCallback | This callback is executed whenever the element is attached to the DOM, this can also be triggered when the node is moved and can be called before the element contents are fully charged, on it's execution is common to setup document-level callbacks such as `on-click` (_Annotated event listeners https://is.gd/qFVUW2_) |
 | disconnectedCallback | This callback is called when the element is removed from the document, on it's execution is common to remove the event listeners added during `connectedCallback` |
 | ready | The `CustomElements API` doesn't provide a one-time initialization callback. For that reason Polymer includes the callback `ready()` to cover this functionality, the `PolymerElement` class initializes your element's template and data system during the ready callback, so if you override ready, you must call super.ready() before accessing the element's shadow tree.<br><br><ul><li>`Creates` and attaches the element's `Shadow DOM` tree.</li><li>`Initializes` the `data system`, propagating intial values to data bindings.</li><li>Allows `observers and computed properties to run` (as soon as any of their dependencies are defined).</li>|
@@ -79,6 +79,26 @@ For other reactions, call the superclass method. This is required so Polymer can
 connectedCallback() {
   super.connectedCallback();
   // …
+}
+```
+
+---
+## Defer non-critical work
+When possible, defer work until after first paint. The `render-status` module provides an `afterNextRender` utility for this purpose.
+In most cases, you can call `afterNextRender` from either the `constructor` or the `ready` callback with similar results. For anything `requiring` access to the element's `shadow tree`, use the `ready` callback.
+
+**I.E**
+```
+class DeferElement extends PolymerElement {
+  ...
+  constructor() {
+    super();
+    // When possible, use afterNextRender to defer non-critical
+    // work until after first paint.
+    afterNextRender(this, function() {
+      this.addEventListener('click', this._handleClick);
+    });
+  }
 }
 ```
 
