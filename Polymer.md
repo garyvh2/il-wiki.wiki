@@ -42,9 +42,10 @@ To fulfill this purpose, Polymer presents the class `PolymerElement` which provi
 | <img src="https://github.com/garyvh2/il-wiki/blob/master/img/element.PNG?raw=true" width="500px"> | <img src="https://github.com/garyvh2/il-wiki/blob/master/img/polymer-element.png?raw=true?raw=true" width="500px"> |
 | _This is an example of the inheritance diagram for the DOM Input Element_ | _This is the inheritance diagram for Polymer's PolymerElement Class_ |
 
-### About Custom Elements
-#### [Custom Element Types](https://github.com/garyvh2/il-wiki/wiki/Custom-Element-Types)
-#### [Life Cycle Callbacks](https://github.com/garyvh2/il-wiki/wiki/Life-Cycle-Callbacks)
+| About Custom Elements |
+| ------------------------- |
+| **[Custom Element Types](https://github.com/garyvh2/il-wiki/wiki/Custom-Element-Types)** |
+| **[Life Cycle Callbacks](https://github.com/garyvh2/il-wiki/wiki/Life-Cycle-Callbacks)** |
 
 ---
 
@@ -66,3 +67,5 @@ To fulfill this purpose, Polymer presents the class `PolymerElement` which provi
 * [MDN Web Component Examples](https://github.com/mdn/web-components-examples)
 * [W3 DOM Documentation](https://www.w3.org/TR/html50/dom.html)
 * [Blink (for Chrome) HTML Renderer](https://is.gd/zJlVEU)
+
+
