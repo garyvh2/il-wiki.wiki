@@ -44,8 +44,8 @@ To fulfill this purpose, Polymer presents the class `PolymerElement` which provi
 
 ---
 ### About Custom Elements
-#### [Custom Element Types]()
-#### [Life Cycle Callbacks]()
+#### [Custom Element Types](https://github.com/garyvh2/il-wiki/wiki/Custom-Element-Types)
+#### [Life Cycle Callbacks](https://github.com/garyvh2/il-wiki/wiki/Life-Cycle-Callbacks)
 
 ---
 
